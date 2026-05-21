@@ -1,0 +1,8 @@
+name=input("your good name please")
+print(f"hello {name},welcome to Manas Mansion")
+item=input("what chaya do you want kattan or paal")
+print(f"{item} is a good choice sir")
+bill=input("Bill edukkatto sir ")
+print(f"{bill} 10 roopayaanu sir")
+print("Thankyou si
+      
